@@ -1,5 +1,5 @@
 {
-  "host": "root@95.217.199.123",
+  "host": "root@set-HETZNER_HOST.invalid",
   "services": {
     "resolver": {
       "image": "boundry-resolver",
