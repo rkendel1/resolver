@@ -23,7 +23,7 @@
     "@appport/authorization": "1.4.0",
     "@appport/core": "1.13.0",
     "@appport/protocol": "1.8.0",
-    "@appport/resolver-client": "0.3.1",
+    "@appport/resolver-client": "0.3.2",
     "@appport/resolver-core": "0.2.0",
     "@appport/schema": "1.2.2",
     "@appport/sdk": "1.13.0",
