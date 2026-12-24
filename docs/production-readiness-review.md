@@ -484,4 +484,5 @@ hit 1.7 µs; listing 1,000 references 17 ms.
 4. **SSRF through agent discovery (O3)** for principals with `write` (P0.4).
 5. **Rotated secrets stay revealable through pinned revisions (O2).** After a leak, revoke the reference
    instead of rotating it, until P1.2 is done.
-6. **Not published, no licence, not merged** (P0.6).
+6. **Not published, no licence, not merged** (P0.6). (2026-12-24: merged and published since, 0.4.3 at the time of writing; the packages
+   still declare no licence.)

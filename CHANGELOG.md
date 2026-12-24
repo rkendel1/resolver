@@ -1,8 +1,19 @@
 # Changelog
 
+## Unreleased
+
+- **`npm ci` works again.** The server required `@appport/resolver-client` 0.3.1 while the workspace client was 0.3.2, so a clean install
+  (and every CI job, since client 0.3.2) stopped there. The server now requires 0.3.2, the client released with it. No version changes: the
+  published server 0.4.3 still brings client 0.3.1 until a server patch is released.
+- **Still failing, separately: the consumer check** (`scripts/consumer-check.mjs`, failing since `@appport/sdk` 1.8.1 was
+  published on 2026-11-11). It installs FeltKit 0.3.22, which pins `@appport/sdk` 1.8.0 exactly, while the client takes a range: first npm
+  chose a newer SDK for it, and now it needs `^1.13.0`, so one shared copy is impossible. Beside
+  FeltKit 0.6.14 (`--feltkit 0.6.14`) there is one copy of every package, and only the check's own expectation of
+  `@appport/protocol` 1.5.0 fails.
+
 ## server 0.4.3 / client 0.3.2
 
-_Prepared, not published._
+_Published 2026-11-25._
 
 - **A long-lived connection no longer loses its authentication.** A WebSocket connection authenticates once, and the
   server kept its session for two minutes after the last call. A client quiet for longer (an agent between turns)
@@ -16,7 +27,7 @@ _Prepared, not published._
 
 ## client 0.3.1
 
-_Prepared, not published._
+_Published 2026-11-25._
 
 - **`live` now holds for a client constructed with `new`.** `new ResolverClient({ live: true })` (the default)
   never subscribed to change notifications: only `ResolverClient.connect()` and `watch()` started the stream, so
@@ -25,7 +36,7 @@ _Prepared, not published._
 
 ## 0.4.0 / client 0.3.0 / core 0.2.0
 
-_Prepared, not published._
+_Published 2026-11-12._
 
 ### Enforced mutation authority
 

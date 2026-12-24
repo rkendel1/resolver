@@ -109,9 +109,11 @@ here. The shared-local-state variants (two processes, one host) run and pass.
 packages control holds: client 0.3.0 installed from its tarball, the SDK within `^1.7.0`, one `@appport/protocol`
 module. It reports one ✗, duplicated `@appport/*` copies in the whole graph. That comes from the published FeltKit
 0.3.22's own pins, and the identical ✗ appears on unmodified 0.3.3. The script reports it without failing, by design.
+(Correction, 2026-12-24: it does fail. FeltKit 0.3.22 counts as aligned, so the script requires that assertion, and CI has failed on it. See the
+changelog, "Unreleased".)
 
 ## Versions
 
-`@appport/resolver-core` 0.2.0, `@appport/resolver-client` 0.3.0, `@appport/resolver` 0.4.0. Not published. The server
+`@appport/resolver-core` 0.2.0, `@appport/resolver-client` 0.3.0, `@appport/resolver` 0.4.0, published 2026-11-12. The server
 now links the workspace client: 0.3.3 pinned the published client 0.2.3, so the CLI could not use client features
 of this workspace.
