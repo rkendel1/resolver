@@ -2,6 +2,16 @@
   "name": "@appport/resolver",
   "version": "0.4.3",
   "description": "The resolver: an AppPort host that stores typed, revisioned, steerable references on FeltDB, with AppPort Services API keys and secret custody.",
+  "homepage": "https://www.boundry.company/products/resolver/",
+  "keywords": [
+    "resolver",
+    "configuration",
+    "feature-flags",
+    "secrets",
+    "model-routing",
+    "appport",
+    "feltdb"
+  ],
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
